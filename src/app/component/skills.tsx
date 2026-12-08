@@ -38,15 +38,28 @@ const Skills = () => {
           {/* Skills Grid */}
           <div className="flex flex-wrap -m-4">
             {[
-              { name: "Python", level: "90%" },
-              { name: "FastAPI", level: "85%" },
-              { name: "Next.js", level: "85%" },
-              { name: "TypeScript/JavaScript", level: "85%" },
-              { name: "Prompt Engineering", level: "85%" },
-              { name: "OpenAI Agents SDK", level: "80%" },
-              { name: "Docker", level: "75%" },
-              { name: "React", level: "75%" },
-              { name: "HTML/CSS", level: "80%" },
+            // Digital Marketing & E-commerce
+  { name: "Social Media Management", level: "80%" },
+  { name: "Content Creation & Planning", level: "80%" },
+  { name: "Meta Ads Campaign Setup", level: "75%" },
+  { name: "WordPress", level: "80%" },
+  { name: "WooCommerce", level: "80%" },
+  { name: "Product Listing & Store Management", level: "80%" },
+
+  // Front-End Development
+  { name: "HTML/CSS", level: "80%" },
+  { name: "JavaScript/TypeScript", level: "85%" },
+  { name: "React", level: "75%" },
+  { name: "Next.js", level: "85%" },
+
+  // AI & Backend Development
+  { name: "Python", level: "90%" },
+  { name: "FastAPI", level: "85%" },
+  { name: "Prompt Engineering", level: "85%" },
+  { name: "OpenAI Agents SDK", level: "80%" },
+  { name: "Docker", level: "75%" },
+  { name: "PostgreSQL & Qdrant", level: "75%" },
+
             ].map((skill, index) => (
               <motion.div
                 key={index}

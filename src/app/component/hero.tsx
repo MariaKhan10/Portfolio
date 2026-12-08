@@ -18,7 +18,14 @@ const Hero = () => {
               <br className="hidden lg:inline-block" />
               <Typewriter
                 options={{
-                  strings: ["Maria Khan", "Full Stack Developer", "Agentic AI Engineer", "Web Developer", "Frontend Developer"],
+               strings: [
+  "Maria Khan",
+  "Digital Marketing Enthusiast",
+  "E-commerce Specialist",
+  "Social Media Manager",
+  "Front-End Developer",
+  "Agentic AI Engineer"
+],
                   autoStart: true,
                   loop: true,
                 }}
@@ -26,7 +33,7 @@ const Hero = () => {
             </h1>
             <div className="w-[300px] h-[2px] bg-blue-700"></div>
          <p className="mb-8 leading-relaxed text-white mt-2">
-  Agentic AI and Full Stack Developer specializing in AI-native, cloud-ready applications. Experienced in building end-to-end systems using Next.js and FastAPI, integrating LLM-powered automation, RAG pipelines, and intelligent agent workflows. Focused on designing scalable architectures that bridge artificial intelligence with real-world applications.
+  A digital marketing and technology enthusiast with hands-on experience in social media management, e-commerce store development, and modern web applications. I work with digital platforms and development tools to create engaging online experiences and practical solutions for businesses.
 </p>
             <div className="flex justify-center">
               <Link href={"#Contact"}>

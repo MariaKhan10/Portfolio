@@ -45,18 +45,20 @@ const About = () => {
               {/* Divider */}
               <div className="w-24 h-[3px] bg-gradient-to-r from-[#4facfe] to-transparent mb-6"></div>
 
-              <p className="mb-5 leading-relaxed text-gray-300">
-                I'm Maria Khan, an Agentic AI and Full Stack Developer focused on building AI-native, cloud-ready, and spec-driven applications. I design and develop end-to-end systems using Next.js, FastAPI, and modern databases while integrating LLM-powered automation and intelligent agent workflows.
-              </p>
+              
+<p className="mb-5 leading-relaxed text-gray-300">
+  I'm Maria Khan, a Digital Marketing and E-commerce enthusiast with a background in Front-End Development and Agentic AI. I work on building engaging digital experiences, managing social media content, developing e-commerce stores, and creating modern web applications.
+</p>
 
-              <p className="mb-6 leading-relaxed text-gray-400">
-                My expertise includes building RAG-based systems, AI task automation platforms, and cloud-native applications deployed with Docker and Kubernetes. I enjoy architecting production-ready solutions that bridge artificial intelligence with real-world use cases.
-              </p>
+<p className="mb-6 leading-relaxed text-gray-400">
+  My practical work includes social media management, Meta Ads campaign setup, WordPress and WooCommerce store development, product listing, and content creation. Alongside digital marketing, I build web applications and AI-powered solutions using modern technologies. I enjoy combining creativity and technology to solve real-world problems and support digital growth.
+</p>
 
-              {/* Tech Stack Highlight */}
-              <p className="mb-6 text-sm text-gray-400">
-                <span className="text-[#4facfe] font-medium">Tech Stack:</span> Python, FastAPI, Next.js, TypeScript, PostgreSQL, Qdrant, OpenAI Agents SDK, Docker, Kubernetes
-              </p>
+{/* Tech Stack Highlight */}
+<p className="mb-6 text-sm text-gray-400">
+  <span className="text-[#4facfe] font-medium">Skills & Technologies:</span> Digital Marketing, Social Media Management, Meta Ads, WordPress, WooCommerce, HTML, CSS, JavaScript, TypeScript, React, Next.js, Python, FastAPI, OpenAI Agents SDK, PostgreSQL, Qdrant, Docker
+</p>
+
 
               {/* Button */}
               <a href="/cv/cv.pdf" target="_blank" rel="noopener noreferrer">
