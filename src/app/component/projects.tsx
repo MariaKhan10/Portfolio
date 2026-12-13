@@ -52,7 +52,7 @@ const Project = () => {
 
 
 
-{/* Project 2 - MCLÉRA */}
+{/* Project 1 - MCLÉRA */}
 <motion.div
   initial={{ opacity: 0, y: 50 }}
   whileInView={{ opacity: 1, y: 0 }}
@@ -94,7 +94,58 @@ const Project = () => {
 
 
 
-  {/* { Project 1 } */}
+
+{/* Project 2 - MCLÉRA Meta Ads Campaign */}
+<motion.div
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: false, amount: 0.2 }}
+  transition={{ duration: 0.6, ease: "easeOut" }}
+  whileHover={{
+    boxShadow: "0px 4px 30px rgba(0, 123, 255, 0.5)",
+    scale: 1.02,
+  }}
+  className="lg:w-1/3 sm:w-1/2 p-4 cursor-pointer"
+>
+  <div className="flex relative h-60 overflow-hidden">
+    <Image
+      alt="MCLÉRA Meta Ads Campaign"
+      className="absolute inset-0 w-full h-full object-cover object-center"
+      src={require("../../../public/pictures/mclera-ads.png")}
+    />
+
+    <div className="px-4 py-4 relative z-10 w-full border-4 border-gray-200 bg-white opacity-0 hover:opacity-100 transition-opacity duration-300">
+      <h2 className="tracking-widest text-sm title-font font-medium text-blue-500 mb-1">
+        Digital Marketing & Meta Ads
+      </h2>
+
+      <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
+        MCLÉRA – Ads Campaign
+      </h1>
+
+      <p className="leading-relaxed line-clamp-3 text-gray-700 mb-3">
+        Planned and launched a Meta engagement campaign for
+        MCLÉRA to build brand awareness and generate customer
+        inquiries through Facebook and Instagram. This case study
+        includes campaign strategy, performance metrics,
+        screenshots, and key learnings.
+      </p>
+
+      <Link
+        target="_blank"
+        href="/presentations/mclera-campaign-report.pdf"
+      >
+        <p className="leading-relaxed text-blue-500 font-bold hover:underline">
+          View Presentation
+        </p>
+      </Link>
+    </div>
+  </div>
+</motion.div>
+
+
+
+  {/* { Project 3 } */}
             <motion.div
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
