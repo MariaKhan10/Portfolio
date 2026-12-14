@@ -49,19 +49,22 @@ hover:shadow-[0_0_15px_rgba(79,172,254,0.6)]">
             </div>
           </div>
           <div className="lg:max-w-lg lg:w-full md:w-1/2 w-3/6 animate-fade-in-up-strong">
-  <Image
-    className="rounded-full mx-auto shadow-2xl border-4 border-blue-600 transform transition-transform duration-700 hover:scale-110 hover:shadow-[0_0_15px_rgba(0,115,255,0.6)]"
-    alt="hero"
-    src={require("../../../public/pictures/image.png")}
-    width={350}
-    height={350}
-    style={{
-      aspectRatio: "1/1",
-      objectFit: "cover",
-      boxShadow: "0px 4px 10px rgba(0, 0, 0, 0.2)",
-    }}
-    priority
-  />
+ 
+<Image
+  className="rounded-full mx-auto shadow-2xl border-4 border-blue-600 transform transition-transform duration-700 hover:scale-110 hover:shadow-[0_0_15px_rgba(0,115,255,0.6)]"
+  alt="hero"
+  src={require("../../../public/pictures/image.png")}
+  width={400}
+  height={400}
+  style={{
+    aspectRatio: "1/1",
+    objectFit: "cover",
+    objectPosition: "center 10%",
+    boxShadow: "0px 4px 10px rgba(0, 0, 0, 0.2)",
+  }}
+  priority
+/>
+
 </div>
 
 
