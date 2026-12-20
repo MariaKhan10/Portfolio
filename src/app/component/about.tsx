@@ -1,75 +1,135 @@
+
 import Image from "next/image";
 import React from "react";
+import { ArrowUpRight } from "lucide-react";
 
 const About = () => {
   return (
     <div id="about">
-      <section className="text-white body-font bg-gradient-to-br from-black via-[#0a0a0a] to-[#111] py-20 px-6">
+      <section className="relative overflow-hidden bg-[#09090B] text-white py-24 px-6">
 
-        <div className="container mx-auto flex px-5 py-16 md:flex-row flex-col items-center gap-10">
+        {/* Background accents */}
+<div className="absolute top-20 left-[-150px] w-[300px] h-[300px] rounded-full bg-[#D9A5B8]/[0.06] blur-[110px]" />
+<div className="absolute bottom-0 right-[-100px] w-[300px] h-[300px] rounded-full bg-[#C8AD83]/[0.05] blur-[110px]" />
 
-          {/* IMAGE SIDE */}
-          <div className="lg:max-w-lg lg:w-full md:w-1/2 w-full flex justify-center">
+        <div className="relative container mx-auto max-w-6xl">
 
-            {/* Glass Image Card */}
-            <div className="bg-cyan-600 backdrop-blur-xl rounded-2xl p-1">
-              <Image
-                className="object-cover object-center rounded-xl w-[300px] h-[350px] transition-transform duration-500 hover:scale-105"
-                alt="about"
-                src={require("../../../public/pictures/aboutmepic2.jpg")}
-                width={500}
-                height={500}
-                style={{
-                  filter: "brightness(1.1) contrast(1.05) saturate(1.1)",
-                }}
-              />
-            </div>
+          {/* Section heading */}
+          <div className="mb-14">
+            <p className="text-[#C8AD83] text-xs tracking-[0.35em] uppercase mb-4">
+              A Little Introduction
+            </p>
 
+            <h2 className="text-4xl sm:text-5xl font-light tracking-tight">
+              About <span className="font-semibold text-[#D9A5B8]">Me.</span>
+            </h2>
+
+            <div className="w-20 h-[1px] bg-[#C8AD83] mt-6" />
           </div>
 
-          {/* TEXT SIDE */}
-          <div className="lg:flex-grow md:w-1/2 flex flex-col md:items-start md:text-left items-center text-center">
+          <div className="grid md:grid-cols-2 gap-14 lg:gap-20 items-center">
 
-            {/* Glass Text Card */}
-            <div className="bg-black/5 backdrop-blur-xl rounded-2xl p-8">
+            {/* Image side */}
+            <div className="relative flex justify-center md:justify-start">
 
-              <h1 className="title-font sm:text-4xl text-3xl mb-4 font-semibold">
+              <div className="relative w-[290px] sm:w-[340px]">
 
-                {/* Gradient Heading */}
-                <span className="bg-gradient-to-r from-[#4facfe] via-[#00f2fe] to-[#00d4ff] text-transparent bg-clip-text">
-                  About Me
-                </span>
+                {/* Decorative frame */}
+                <div className="absolute -top-4 -left-4 w-full h-full border border-[#C8AD83]/40 rounded-t-[160px] rounded-b-2xl" />
 
-              </h1>
+                {/* Image */}
+                <div className="relative z-10 overflow-hidden rounded-t-[160px] rounded-b-2xl border border-white/10 bg-[#151217]">
+                  <Image
+                    src={require("../../../public/pictures/aboutmepic2.jpg")}
+                    alt="Maria Khan"
+                    width={500}
+                    height={600}
+                    className="w-full h-[390px] sm:h-[450px] object-cover object-center transition-transform duration-700 hover:scale-105"
+                    style={{
+                      filter: "brightness(0.95) contrast(1.05)",
+                    }}
+                  />
+                </div>
 
-              {/* Divider */}
-              <div className="w-24 h-[3px] bg-gradient-to-r from-[#4facfe] to-transparent mb-6"></div>
+                {/* Image accent */}
+                <div className="absolute -bottom-5 -right-5 z-20 w-20 h-20 rounded-full border border-[#C8AD83]/40 bg-[#111014] flex items-center justify-center">
+                  <span className="text-[#C8AD83] text-3xl font-light">M.</span>
+                </div>
+              </div>
+            </div>
 
-              
-<p className="mb-5 leading-relaxed text-gray-300">
-  I'm Maria Khan, a Digital Marketing and E-commerce enthusiast with a background in Front-End Development and Agentic AI. I work on building engaging digital experiences, managing social media content, developing e-commerce stores, and creating modern web applications.
-</p>
+            {/* Text side */}
+            <div className="flex flex-col">
 
-<p className="mb-6 leading-relaxed text-gray-400">
-  My practical work includes social media management, Meta Ads campaign setup, WordPress and WooCommerce store development, product listing, and content creation. Alongside digital marketing, I build web applications and AI-powered solutions using modern technologies. I enjoy combining creativity and technology to solve real-world problems and support digital growth.
-</p>
+              <p className="text-[#C8AD83] text-xs tracking-[0.25em] uppercase mb-5">
+                Digital Marketing & E-Commerce
+              </p>
 
-{/* Tech Stack Highlight */}
-<p className="mb-6 text-sm text-gray-400">
-  <span className="text-[#4facfe] font-medium">Skills & Technologies:</span> Digital Marketing, Social Media Management, Meta Ads, WordPress, WooCommerce, HTML, CSS, JavaScript, TypeScript, React, Next.js, Python, FastAPI, OpenAI Agents SDK, PostgreSQL, Qdrant, Docker
-</p>
+              <h3 className="text-2xl sm:text-3xl leading-snug font-light mb-7">
+                Creativity meets technology to create
+                <span className="text-[#D9A5B8] font-medium"> meaningful digital experiences.</span>
+              </h3>
 
+              <p className="text-gray-300 leading-8 text-[15px] mb-5">
+                I'm Maria Khan, a Digital Marketing and E-Commerce enthusiast
+                with a background in Front-End Development and Agentic AI.
+                I enjoy creating digital experiences that connect brands with
+                people and support online growth.
+              </p>
 
-              {/* Button */}
-              <a href="/cv/cv.pdf" target="_blank" rel="noopener noreferrer">
-                <button className="inline-flex items-center justify-center text-white 
-                bg-cyan-600/90 py-2 px-8 rounded-xl text-lg font-medium
-                transition-all duration-300 
-                hover:bg-cyan-500 hover:scale-105 
-                hover:shadow-[0_0_20px_rgba(0,212,255,0.7)]">
-                  View CV
-                </button>
-              </a>
+              <p className="text-gray-400 leading-8 text-[15px] mb-8">
+                My practical experience includes social media management,
+                Meta Ads campaign setup, content creation, product listing,
+                and developing WordPress and WooCommerce stores. I also build
+                modern web applications using technologies like React and
+                Next.js, combining creative thinking with technical skills.
+              </p>
+
+              {/* Skills */}
+              <div className="border-t border-white/10 pt-6 mb-8">
+                <p className="text-white text-sm font-medium mb-4">
+                  What I Work With
+                </p>
+
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    "Digital Marketing",
+                    "Social Media",
+                    "Meta Ads",
+                    "E-Commerce",
+                    "WordPress",
+                    "WooCommerce",
+                    "SEO",
+                    "React",
+                    "Next.js",
+                    "Python",
+                    "Agentic AI",
+                  ].map((skill) => (
+                    <span
+                      key={skill}
+                      className="px-3 py-2 text-xs tracking-wide text-gray-300 border border-white/10 rounded-full bg-white/[0.03] hover:border-[#C8AD83]/50 hover:text-[#C8AD83] transition-all duration-300"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* CV button */}
+              <div>
+                <a
+                  href="/cv/cv.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-3 px-7 py-3 rounded-full border border-[#C8AD83]/60 text-[#E4D2B4] text-sm tracking-wide hover:bg-[#C8AD83] hover:text-black transition-all duration-300 group"
+                >
+                  View My CV
+                  <ArrowUpRight
+                    size={17}
+                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                  />
+                </a>
+              </div>
 
             </div>
           </div>
